@@ -148,7 +148,7 @@ object Repositories {
         engine = OkHttp.create()
         rateLimit = RateLimit.Free
         cache = OpenF1Cache.memory(maxEntries = 48)
-        userAgent = "openf1-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/openf1-kotlin)"
+        userAgent = "openf1-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/openf1-kotlin)"
         this.retries = retries
         rateLimitRetries = 5
     }

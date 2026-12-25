@@ -37,7 +37,7 @@ public class OpenF1Config internal constructor() {
     public var cache: OpenF1Cache? = OpenF1Cache.memory()
 
     /** Sent with every request. */
-    public var userAgent: String = "openf1-kotlin/1.0.0 (+https://github.com/halilozel1903/openf1-kotlin)"
+    public var userAgent: String = "openf1-kotlin/1.1.0 (+https://github.com/halilozel1903/openf1-kotlin)"
 
     /** Timeout of one request, in milliseconds. Large queries (all laps of a race) can take a few seconds. */
     public var requestTimeoutMillis: Long = 60_000
